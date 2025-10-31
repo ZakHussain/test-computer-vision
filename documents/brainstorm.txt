@@ -1,0 +1,9 @@
+Brainstorm: USB Camera Face Highlight Tool
+
+1. Confirm dependencies (OpenCV, tkinter) available; rely on built-in tkinter and cv2 for capture/display.
+2. Access USB UVC camera via cv2.VideoCapture(0); expose camera index as configurable constant if needed.
+3. Implement a Tkinter GUI: root window with video display label and a button to trigger face detection.
+4. Update frames on a timer using root.after; convert OpenCV BGR frames to RGB PhotoImage via PIL (if installed) or tkinter-compatible conversion using cv2.cvtColor and ImageTk.
+5. Integrate Haar cascade face detector from cv2.data.haarcascades; on button press, run detection on latest frame and draw rectangles atop the display copy.
+6. Handle graceful shutdown (release camera on window close) and basic error handling if camera unavailable.
+7. Keep code modular: encapsulate in class for clarity and future enhancements (saving snapshots, toggling continuous detection, etc.).

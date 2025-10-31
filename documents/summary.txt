@@ -1,0 +1,8 @@
+Summary: Face Detection Viewer
+- Added `face_detection_viewer.py`, a Tkinter GUI that streams frames from a UVC USB camera using OpenCV and lets the user trigger short-lived face detection overlays.
+- Stored face detection state so rectangles only render immediately after the user clicks Detect Faces, keeping the preview unobstructed otherwise.
+- Wrapped GUI lifecycle to release the camera cleanly on window close and surface clear status messages for unavailable frames or missing cascades.
+- Saved brainstorming notes beforehand at documents/brainstorm.txt as requested and prepared runnable instructions in the session recap.
+
+  Install deps with pip install -r requirements.txt, then run python
+  face_detection_viewer.py.
